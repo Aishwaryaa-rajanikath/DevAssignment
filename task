@@ -1,0 +1,28 @@
+
+
+def analyze_numbers(numbers):
+    """Return the average, minimum, and maximum of a list of numbers."""
+    avg = sum(numbers) / len(numbers)
+    smallest = min(numbers)
+    largest = max(numbers)
+    return avg, smallest, largest
+
+def main():
+    print("Number Analyzer")
+    print("----------------")
+    
+    raw_input = input("Enter numbers separated by commas: ")
+    
+
+    numbers = [float(x.strip()) for x in raw_input.split(",") if x.strip()]
+    
+    avg, smallest, largest = analyze_numbers(numbers)
+    
+    print("\nResults:")
+    print(f"Numbers entered: {numbers}")
+    print(f"Average: {avg:.2f}")
+    print(f"Smallest: {smallest}")
+    print(f"Largest: {largest}")
+
+if __name__ == "__main__":
+    main()
